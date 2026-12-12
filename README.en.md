@@ -1,0 +1,180 @@
+<p align="center"><a href="README.md">Tiếng Việt</a> · <b>English</b></p>
+
+<p align="center">
+  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer — Action RPG · Puzzle · Horror" width="100%">
+</p>
+
+<p align="center">
+  I design games around one principle: <b>real depth that players can recognise easily.</b><br>
+  <sub><i>Idea → GDD → playable build.</i></sub>
+</p>
+
+<p align="center">
+  🎯 <b>Open to:</b> Game Designer roles · <a href="https://tuannor.github.io/?lang=en"><b>Portfolio: tuannor.github.io</b></a>
+</p>
+
+<p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
+
+<!-- ───────────── GAME 1: RUNEBLOCK ───────────── -->
+<h3 align="center">🔷 RUNEBLOCK – Tower of Runes</h3>
+
+<p align="center">
+  <a href="https://tuannor.itch.io/runeblock">
+    <img src="assets/runeblock_gameplay.gif" alt="RUNEBLOCK gameplay: cleared lines burst into spells that defeat a monster" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>Block puzzle × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.14</p>
+
+<p align="center"><i>Every line you complete bursts into a spell: Fire deals damage, Ice raises a shield, Leaf heals, Gold brings back money. Climb the 7 acts of the tower, collect relics and take down multi-phase bosses.</i></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>🎯 My role</b><br>
+      Concept · Game design · GDD · Balancing<br>
+      <sub>Programming, 3D (Blender) and music (REAPER) made with AI tools under my direction.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>🧠 Design highlights</b><br>
+      • Pillar: <i>Learn in 5 seconds, master in 50 hours</i><br>
+      • Balance verified with bots simulating hundreds of runs<br>
+      • The GDD logs each problem → fix across 14 versions
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/runeblock/releases/latest"><img src="assets/btn-download.svg" alt="Download demo"></a>
+  <a href="https://tuannor.itch.io/runeblock"><img src="assets/btn-itch.svg" alt="Play on itch.io"></a>
+  <a href="https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md"><img src="assets/btn-gdd.svg" alt="Read the GDD"></a>
+  <a href="https://github.com/TuanNor/runeblock/blob/main/README.en.md"><img src="assets/btn-repo.svg" alt="View repo"></a>
+</p>
+
+<br>
+
+<!-- ───────────── GAME 2: SÂU SÁCH SỬA SAI ───────────── -->
+<h3 align="center">📜 Sâu Sách Sửa Sai <sub>(The Bookworm Fixes the Tales)</sub></h3>
+
+<p align="center">
+  <a href="https://tuannor.itch.io/sau-sach-sua-sai">
+    <img src="assets/sausach_gameplay.gif" alt="Sâu Sách Sửa Sai gameplay: an enemy chants a spell and Mọt slashes its words" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>Action × Word puzzle</b> · Unity 6 (2D URP) · Windows · Demo v0.1 · TTLG</p>
+
+<p align="center"><i>Vietnamese fairy tales have been written wrong. You are Mọt, a bookworm with a calligraphy brush: slash the right word and the meaning of the sentence changes, and the world changes with it. Each tale has 3 endings depending on which words you cut or keep.</i></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>🎯 My role</b><br>
+      Concept · Game design · GDD · Story<br>
+      <sub>Code and visuals made with AI tools under my direction.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>🧠 Design highlights</b><br>
+      • Pillars: <i>Words are rules · Readable in 3 seconds</i><br>
+      • Each tale adds exactly one new word rule<br>
+      • Đông Hồ folk-painting style with burnt paper edges
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/sau-sach-sua-sai/releases/latest"><img src="assets/btn-download.svg" alt="Download demo"></a>
+  <a href="https://tuannor.itch.io/sau-sach-sua-sai"><img src="assets/btn-itch.svg" alt="Play on itch.io"></a>
+  <a href="https://indiegamesvn.com/games/sau-sach-sua-sai-9e6318"><img src="assets/btn-igvn.svg" alt="View on Indie Games VN"></a>
+  <a href="https://github.com/TuanNor/sau-sach-sua-sai/blob/main/README.en.md"><img src="assets/btn-repo.svg" alt="View repo"></a>
+</p>
+
+<br>
+
+<!-- ───────────── GAME 3: HAI ĐỊNH LUẬT ───────────── -->
+<h3 align="center">⚖️ Hai Định Luật <sub>(Two Laws)</sub></h3>
+
+<p align="center">
+  <a href="https://tuannor.itch.io/hai-dinh-luat">
+    <img src="assets/haidinhluat_gameplay.gif" alt="Hai Định Luật gameplay: a turn-based battle with spell casting" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>Turn-based RPG · Pixel art</b> · Unity 6 · Windows · Demo</p>
+
+<p align="center"><i>In the Academy City of Arcadia, reality obeys whichever claim about it is most certain: science grows stronger the more it is observed, magic is strong only while no one sees through it. Write rules onto the battlefield, chant spells, and choose which law gets to stay.</i></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>🎯 My role</b><br>
+      Concept · Game design · World &amp; story<br>
+      <sub>Programming, visuals and music made with AI tools under my direction.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>🧠 Design highlights</b><br>
+      • Every rule follows from one principle about the world<br>
+      • Science accumulates Data, magic loses Mystery<br>
+      • 4 law slots, 3 paths, 3 endings
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/hai-dinh-luat/releases/latest"><img src="assets/btn-download.svg" alt="Download demo"></a>
+  <a href="https://tuannor.itch.io/hai-dinh-luat"><img src="assets/btn-itch.svg" alt="Play on itch.io"></a>
+  <a href="https://github.com/TuanNor/hai-dinh-luat/blob/main/README.en.md"><img src="assets/btn-repo.svg" alt="View repo"></a>
+</p>
+
+<p align="center"><img src="assets/div-wip-en.svg" alt="In development" width="100%"></p>
+
+| Game | Genre | In one line |
+|---|---|---|
+| **Tam Sao Thất Bản** | Puzzle · Mobile | Gossip passes from villager to villager, and each one changes the words by their own rule. 365 levels = 365 days |
+| **Perfect Dream** | Horror · Exploration | An employee of a "darkness management" company steps into Vietnamese folk ghost stories to harvest their essence |
+| **Kẻ Mang Án** | Action RPG | 7 regions of the Great Sins, 14 weapons × 7 elements, Spare or Kill choices leading to 8 endings |
+
+<p align="center"><b>Game design specialties</b></p>
+
+| Specialty | Where it shows |
+|---|---|
+| ⚔️ **Combat Design** | The combat of RUNEBLOCK (cleared lines become spells, enemies telegraph attacks) and Sâu Sách Sửa Sai (slashing words, Slow Reading, dodging) |
+| 👑 **Boss Design** | Multi-phase bosses, weak points that change per phase, a dedicated theme for each boss |
+| 🖥️ **UI/UX Design** | HUD, tower map, tutorial screens, Đông Hồ storybook interface |
+
+<p align="center"><sub>Side skill outside game design: <b>Frontend Developer</b></sub></p>
+
+<p align="center"><img src="assets/div-writing.svg" alt="Design Writing" width="100%"></p>
+
+The design documents are written in Vietnamese.
+
+| Game | Game Pitch | GDD (portfolio edition) | Highlight |
+|---|---|---|---|
+| **RUNEBLOCK** | [Read](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.pdf) | [Read](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.pdf) · [Full](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Balancing with simulation bots; a problem → decision log across 14 prototype rounds |
+| **Sâu Sách Sửa Sai** | [Read](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.pdf) | [Read](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.pdf) | A six-slot grammar with five sentence-reading rules; decisions made after playtests |
+| **Hai Định Luật** | [Read](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.pdf) | [Read](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.pdf) | Every rule derived from one principle about the world; the ending is chosen through the finishing move |
+
+<p align="center"><img src="assets/div-tools-en.svg" alt="Tools" width="100%"></p>
+
+<p align="center"><img src="assets/tools.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, REAPER, FFmpeg, Claude, itch.io" width="90%"></p>
+
+<p align="center"><img src="assets/div-snake-en.svg" alt="Commit journey" width="100%"></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuanNor/TuanNor/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuanNor/TuanNor/output/snake-light.svg">
+    <img alt="A snake eating the commit grid" src="https://raw.githubusercontent.com/TuanNor/TuanNor/output/snake-dark.svg">
+  </picture>
+</p>
+
+<p align="center"><img src="assets/div-contact-en.svg" alt="Contact" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/TuanNor"><img src="assets/contact-github.svg" alt="GitHub TuanNor"></a>
+  <a href="https://tuannor.itch.io"><img src="assets/contact-itch.svg" alt="itch.io tuannor"></a>
+  <a href="mailto:tosytuan8904@gmail.com"><img src="assets/contact-email.svg" alt="Email tosytuan8904@gmail.com"></a>
+  <a href="https://www.facebook.com/TLYAO9999"><img src="assets/contact-facebook.svg" alt="Facebook TLYAO9999"></a>
+</p>
+
+<p align="center"><sub>Feedback on the games is always welcome: open an Issue in each game's repo.</sub></p>
