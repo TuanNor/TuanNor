@@ -87,6 +87,42 @@
   <a href="https://github.com/TuanNor/sau-sach-sua-sai"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
 </p>
 
+<br>
+
+<!-- ───────────── GAME 3: HAI ĐỊNH LUẬT ───────────── -->
+<h3 align="center">⚖️ Hai Định Luật</h3>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/hai-dinh-luat">
+    <img src="assets/haidinhluat_gameplay.gif" alt="Hai Định Luật gameplay: trận đánh theo lượt, niệm phép" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>RPG theo lượt · Pixel art</b> · Unity 6 · Windows · Bản demo</p>
+
+<p align="center"><i>Ở Học Đô Arcadia, thực tại nghe theo lời khẳng định nào vững nhất: khoa học mạnh dần khi được quan sát, ma thuật chỉ mạnh khi chưa ai nhìn thấu. Viết luật lên sân đấu, niệm phép, và chọn định luật nào được ở lại.</i></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>🎯 Vai trò của mình</b><br>
+      Ý tưởng · Game design · Thế giới &amp; cốt truyện<br>
+      <sub>Lập trình, hình ảnh và nhạc làm cùng công cụ AI dưới sự chỉ đạo của mình.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>🧠 Điểm thiết kế đáng xem</b><br>
+      • Mọi luật chơi suy ra từ một nguyên lý thế giới<br>
+      • Khoa học tích Dữ liệu, ma thuật mất Thần bí<br>
+      • 4 ô luật, 3 con đường, 3 cái kết
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/hai-dinh-luat/releases/latest"><img src="assets/btn-download.svg" alt="Tải demo"></a>
+  <a href="https://github.com/TuanNor/hai-dinh-luat"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
+</p>
+
 <p align="center"><img src="assets/div-wip.svg" alt="Đang phát triển" width="100%"></p>
 
 | Game | Thể loại | Một câu |
