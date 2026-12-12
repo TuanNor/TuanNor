@@ -83,6 +83,7 @@
 <p align="center">
   <a href="https://github.com/TuanNor/sau-sach-sua-sai/releases/latest"><img src="assets/btn-download.svg" alt="Tải demo"></a>
   <a href="https://tuannor.itch.io/sau-sach-sua-sai"><img src="assets/btn-itch.svg" alt="Chơi trên itch.io"></a>
+  <a href="https://indiegamesvn.com/games/sau-sach-sua-sai-9e6318"><img src="assets/btn-igvn.svg" alt="Xem trên Indie Games VN"></a>
   <a href="https://github.com/TuanNor/sau-sach-sua-sai"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
 </p>
 
