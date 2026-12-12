@@ -168,6 +168,8 @@
 <p align="center">
   <a href="https://github.com/TuanNor"><img src="assets/contact-github.svg" alt="GitHub TuanNor"></a>
   <a href="https://tuannor.itch.io"><img src="assets/contact-itch.svg" alt="itch.io tuannor"></a>
+  <a href="mailto:tosytuan8904@gmail.com"><img src="assets/contact-email.svg" alt="Email tosytuan8904@gmail.com"></a>
+  <a href="https://www.facebook.com/TLYAO9999"><img src="assets/contact-facebook.svg" alt="Facebook TLYAO9999"></a>
 </p>
 
 <p align="center"><sub>Góp ý về game luôn được chào đón: mở Issue ở repo của từng game nhé.</sub></p>
