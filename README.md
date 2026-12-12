@@ -143,9 +143,11 @@
 
 <p align="center"><img src="assets/div-writing.svg" alt="Design Writing" width="100%"></p>
 
-| Tài liệu | Nội dung |
-|---|---|
-| 📄 [GDD – RUNEBLOCK](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Phân tích thị trường, trụ cột, hệ thống, cân bằng bằng bot, nhật ký vấn đề → cách sửa |
+| Game | Game Pitch | GDD (bản portfolio) | Điểm nhấn |
+|---|---|---|---|
+| **RUNEBLOCK** | [Đọc](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.pdf) | [Đọc](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.pdf) · [Đầy đủ](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Cân bằng bằng bot mô phỏng; nhật ký vấn đề → quyết định qua 14 vòng prototype |
+| **Sâu Sách Sửa Sai** | [Đọc](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.pdf) | [Đọc](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.pdf) | Ngữ pháp 6 ô và 5 luật đọc câu; các quyết định sau playtest |
+| **Hai Định Luật** | [Đọc](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.pdf) | [Đọc](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.pdf) | Mọi luật chơi suy ra từ một nguyên lý thế giới; kết chọn bằng chiêu kết liễu |
 
 <p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
 
