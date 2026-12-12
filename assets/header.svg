@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="TuanNor — Game Designer — Action RPG · Puzzle · Horror · Frontend Developer">
-  <title>TuanNor — Game Designer — Action RPG · Puzzle · Horror · Frontend Developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="TuanNor — Game Designer — Action RPG · Puzzle · Horror">
+  <title>TuanNor — Game Designer — Action RPG · Puzzle · Horror</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/><stop offset="0.6" stop-color="#141b26"/><stop offset="1" stop-color="#1b1408"/>
     </linearGradient>
     <linearGradient id="fadeR" x1="0" x2="1"><stop offset="0.55" stop-color="#0d1117" stop-opacity="1"/><stop offset="0.75" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
     <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#E8B04B"/><stop offset="1" stop-color="#F6D78B"/></linearGradient>
-    <clipPath id="type0"><rect x="70" y="171" height="48" width="0"><animate attributeName="width" values="0;760;760;0;0" keyTimes="0.0000;0.2000;0.4250;0.4650;1.0000" dur="12s" repeatCount="indefinite"/></rect></clipPath><clipPath id="type1"><rect x="70" y="171" height="48" width="0"><animate attributeName="width" values="0;0;311;311;0;0" keyTimes="0.0000;0.5000;0.7000;0.9250;0.9650;1.0000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type0"><rect x="70" y="171" height="48" width="0"><animate attributeName="width" values="0;760;760;0;0" keyTimes="0.0000;0.4000;0.8500;0.9300;1.0000" dur="7s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
   <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
   <g opacity="0.85"><animateTransform attributeName="transform" type="translate" from="994 -40" to="994 310" dur="8.8s" begin="-1.2s" repeatCount="indefinite"/>
@@ -60,8 +60,8 @@
   <text x="70" y="78" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#4FD1C5" letter-spacing="3">&gt; XIN CHÀO, MÌNH LÀ</text>
   <text x="66" y="150" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" fill="url(#gold)">Tuấn · TuanNor</text>
 
-  <g clip-path="url(#type0)"><text x="70" y="205" font-family="Consolas, 'Courier New', monospace" font-size="30" fill="#E6EDF3" textLength="760" lengthAdjust="spacingAndGlyphs">Game Designer — Action RPG · Puzzle · Horror</text></g><g clip-path="url(#type1)"><text x="70" y="205" font-family="Consolas, 'Courier New', monospace" font-size="30" fill="#E6EDF3" textLength="311" lengthAdjust="spacingAndGlyphs">Frontend Developer</text></g>
-  <rect y="177" width="4" height="34" fill="#E8B04B"><animate attributeName="x" values="70;836;836;70;70;387;387;70;70" keyTimes="0.0000;0.2000;0.4250;0.4650;0.5000;0.7000;0.9250;0.9650;1.0000" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  <g clip-path="url(#type0)"><text x="70" y="205" font-family="Consolas, 'Courier New', monospace" font-size="30" fill="#E6EDF3" textLength="760" lengthAdjust="spacingAndGlyphs">Game Designer — Action RPG · Puzzle · Horror</text></g>
+  <rect y="177" width="4" height="34" fill="#E8B04B"><animate attributeName="x" values="70;836;836;70;70" keyTimes="0.0000;0.4000;0.8500;0.9300;1.0000" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
 
   <text x="70" y="258" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#8B949E">Từ ý tưởng → GDD → bản chơi được · Unity · Việt Nam</text>
 </svg>

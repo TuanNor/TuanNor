@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer — Action RPG · Puzzle · Horror · Frontend Developer" width="100%">
+  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer — Action RPG · Puzzle · Horror" width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  🎯 <b>Đang tìm vị trí / Open to:</b> Game Designer · Frontend Developer
+  🎯 <b>Đang tìm vị trí / Open to:</b> Game Designer
 </p>
 
 <p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
@@ -101,6 +101,8 @@
 | ⚔️ **Combat Design** | Hệ thống đánh của RUNEBLOCK (xóa hàng ra phép, quái báo trước chiêu) và Sâu Sách Sửa Sai (chém chữ, Đọc Chậm, né) |
 | 👑 **Boss Design** | Trùm nhiều pha, đổi điểm yếu theo pha, nhạc trùm riêng cho từng con |
 | 🖥️ **UI/UX Design** | HUD, bản đồ tháp, màn hướng dẫn chơi, giao diện sách truyện Đông Hồ |
+
+<p align="center"><sub>Nhánh phụ ngoài game design: <b>Frontend Developer</b></sub></p>
 
 <p align="center"><img src="assets/div-writing.svg" alt="Design Writing" width="100%"></p>
 
