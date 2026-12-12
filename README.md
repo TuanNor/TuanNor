@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  🎯 <b>Đang tìm vị trí / Open to:</b> Game Designer
+  🎯 <b>Đang tìm vị trí / Open to:</b> Game Designer · <a href="https://tuannor.github.io"><b>Portfolio: tuannor.github.io</b></a>
 </p>
 
 <p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
