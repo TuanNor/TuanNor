@@ -55,8 +55,8 @@
 <h3 align="center">📜 Sâu Sách Sửa Sai</h3>
 
 <p align="center">
-  <a href="https://github.com/TuanNor/sau-sach-sua-sai">
-    <img src="https://raw.githubusercontent.com/TuanNor/sau-sach-sua-sai/main/images/poster.png" alt="Sâu Sách Sửa Sai poster" width="100%">
+  <a href="https://tuannor.itch.io/sau-sach-sua-sai">
+    <img src="assets/sausach_gameplay.gif" alt="Sâu Sách Sửa Sai gameplay: kẻ địch niệm câu thần chú, Mọt chém chữ" width="100%">
   </a>
 </p>
 
