@@ -1,10 +1,15 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer — Action RPG · Puzzle · Horror" width="100%">
+  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer · Boss Designer · Combat Designer · UI/UX Designer · Frontend Developer" width="100%">
 </p>
 
 <p align="center">
   Mình thiết kế game theo một nguyên tắc: <b>có chiều sâu, nhưng người chơi nhận ra chiều sâu đó thật dễ dàng.</b><br>
   <sub><i>I design games that are deep, yet easy to read. Idea → GDD → playable build.</i></sub>
+</p>
+
+<p align="center">
+  🎯 <b>Đang tìm vị trí / Open to:</b><br>
+  Game Designer · Boss Designer · Combat Designer · UI/UX Designer · Frontend Developer
 </p>
 
 <p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
