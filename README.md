@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer · Boss Designer · Combat Designer · UI/UX Designer" width="100%">
+  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer — Action RPG · Puzzle · Horror · Frontend Developer" width="100%">
 </p>
 
 <p align="center">
@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  🎯 <b>Đang tìm vị trí / Open to:</b><br>
-  Game Designer · Boss Designer · Combat Designer · UI/UX Designer
+  🎯 <b>Đang tìm vị trí / Open to:</b> Game Designer · Frontend Developer
 </p>
 
 <p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
@@ -95,6 +94,14 @@
 | **Perfect Dream** | Horror · Khám phá | Nhân viên công ty "quản lý bóng tối" bước vào truyện ma dân gian để lấy tinh chất |
 | **Kẻ Mang Án** | Action RPG | 7 vùng Đại Tội, 14 vũ khí × 7 hệ, Tha hay Giết dẫn tới 8 cái kết |
 
+<p align="center"><b>Các nhánh trong Game Design</b> · <i>Game design specialties</i></p>
+
+| Nhánh | Thể hiện ở đâu |
+|---|---|
+| ⚔️ **Combat Design** | Hệ thống đánh của RUNEBLOCK (xóa hàng ra phép, quái báo trước chiêu) và Sâu Sách Sửa Sai (chém chữ, Đọc Chậm, né) |
+| 👑 **Boss Design** | Trùm nhiều pha, đổi điểm yếu theo pha, nhạc trùm riêng cho từng con |
+| 🖥️ **UI/UX Design** | HUD, bản đồ tháp, màn hướng dẫn chơi, giao diện sách truyện Đông Hồ |
+
 <p align="center"><img src="assets/div-writing.svg" alt="Design Writing" width="100%"></p>
 
 | Tài liệu | Nội dung |
@@ -104,8 +111,6 @@
 <p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
 
 <p align="center"><img src="assets/tools.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, REAPER, FFmpeg, Claude, itch.io" width="90%"></p>
-
-<p align="center"><sub>Nhánh phụ: <b>Frontend Developer</b> · <i>Side skill: frontend development</i></sub></p>
 
 <p align="center"><img src="assets/div-snake.svg" alt="Hành trình commit" width="100%"></p>
 
