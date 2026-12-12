@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="FEATURED GAMES">
+  <line x1="40" y1="28" x2="280" y2="28" stroke="#E8B04B" stroke-opacity="0.5"/>
+  <line x1="620" y1="28" x2="860" y2="28" stroke="#E8B04B" stroke-opacity="0.5"/>
+  <rect x="290" y="8" width="320" height="40" rx="8" fill="#161b22" stroke="#E8B04B" stroke-opacity="0.6"/>
+  <text x="450" y="34" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="17" letter-spacing="3" fill="#E8B04B">FEATURED GAMES</text></svg>

@@ -1,0 +1,33 @@
+# Vẽ con rắn ăn các ô commit, tự cập nhật mỗi ngày.
+# Kết quả nằm ở nhánh "output" của repo TuanNor/TuanNor.
+name: Snake
+
+on:
+  schedule:
+    - cron: "17 18 * * *"   # mỗi ngày lúc 01:17 giờ Việt Nam
+  workflow_dispatch:         # chạy tay ở tab Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#E8B04B&color_dots=#161b22,#3a2f14,#6b521f,#a87d2c,#E8B04B
+            dist/snake-light.svg?color_snake=#B7791F&color_dots=#ebedf0,#f6e3b4,#ecc56e,#d69e2e,#B7791F
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "Cập nhật con rắn"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

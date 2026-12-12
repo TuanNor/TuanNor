@@ -1,0 +1,120 @@
+<p align="center">
+  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer — Action RPG · Puzzle · Horror" width="100%">
+</p>
+
+<p align="center">
+  Mình thiết kế game theo một nguyên tắc: <b>có chiều sâu, nhưng người chơi nhận ra chiều sâu đó thật dễ dàng.</b><br>
+  <sub><i>I design games that are deep, yet easy to read. Idea → GDD → playable build.</i></sub>
+</p>
+
+<p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
+
+<!-- ───────────── GAME 1: RUNEBLOCK ───────────── -->
+<h3 align="center">🔷 RUNEBLOCK – Tháp Phù Văn</h3>
+
+<p align="center">
+  <a href="https://tuannor.itch.io/runeblock">
+    <img src="assets/runeblock_gameplay.gif" alt="RUNEBLOCK gameplay: xóa hàng nổ phép, hạ quái" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>Xếp khối × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.14</p>
+
+<p align="center"><i>Mỗi hàng bạn lấp kín vỡ ra thành một phép thuật: Lửa gây sát thương, Băng dựng khiên, Lá hồi máu, Vàng mang về tiền. Leo 7 hồi của tòa tháp, gom bảo vật, hạ trùm nhiều pha.</i></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>🎯 Vai trò của mình</b><br>
+      Ý tưởng · Game design · Viết GDD · Cân bằng<br>
+      <sub>Lập trình, 3D (Blender) và nhạc (REAPER) làm cùng công cụ AI dưới sự chỉ đạo của mình.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>🧠 Điểm thiết kế đáng xem</b><br>
+      • Trụ cột: <i>Học trong 5 giây, giỏi trong 50 giờ</i><br>
+      • Cân bằng kiểm chứng bằng bot mô phỏng hàng trăm lượt leo<br>
+      • GDD ghi rõ từng vấn đề → cách sửa qua 14 phiên bản
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/runeblock/releases/latest"><img src="assets/btn-download.svg" alt="Tải demo"></a>
+  <a href="https://tuannor.itch.io/runeblock"><img src="assets/btn-itch.svg" alt="Chơi trên itch.io"></a>
+  <a href="https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md"><img src="assets/btn-gdd.svg" alt="Đọc GDD"></a>
+  <a href="https://github.com/TuanNor/runeblock"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
+</p>
+
+<br>
+
+<!-- ───────────── GAME 2: SÂU SÁCH SỬA SAI ───────────── -->
+<h3 align="center">📜 Sâu Sách Sửa Sai</h3>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/sau-sach-sua-sai">
+    <img src="https://raw.githubusercontent.com/TuanNor/sau-sach-sua-sai/main/images/poster.png" alt="Sâu Sách Sửa Sai poster" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>Hành động × Giải đố chữ</b> · Unity 6 (2D URP) · Windows · Demo v0.1 · TTLG</p>
+
+<p align="center"><i>Truyện cổ tích Việt Nam bị viết sai. Bạn là Mọt, con sâu sách cầm bút lông: chém đúng một chữ thì nghĩa của câu đổi, và thế giới đổi theo. Mỗi truyện có 3 cái kết tùy chữ bạn chém hay giữ.</i></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <b>🎯 Vai trò của mình</b><br>
+      Ý tưởng · Game design · Viết GDD · Cốt truyện<br>
+      <sub>Code và hình ảnh làm cùng công cụ AI dưới sự chỉ đạo của mình.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>🧠 Điểm thiết kế đáng xem</b><br>
+      • Trụ cột: <i>Chữ là luật · Hiểu trong 3 giây</i><br>
+      • Mỗi truyện thêm đúng một luật chữ mới<br>
+      • Phong cách tranh Đông Hồ, mép giấy cháy
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/TuanNor/sau-sach-sua-sai/releases/latest"><img src="assets/btn-download.svg" alt="Tải demo"></a>
+  <a href="https://tuannor.itch.io/sau-sach-sua-sai"><img src="assets/btn-itch.svg" alt="Chơi trên itch.io"></a>
+  <a href="https://github.com/TuanNor/sau-sach-sua-sai"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
+</p>
+
+<p align="center"><img src="assets/div-wip.svg" alt="Đang phát triển" width="100%"></p>
+
+| Game | Thể loại | Một câu |
+|---|---|---|
+| **Tam Sao Thất Bản** | Puzzle · Mobile | Truyền tin đồn qua dân làng, mỗi người một luật đổi chữ. 365 màn = 365 ngày |
+| **Perfect Dream** | Horror · Khám phá | Nhân viên công ty "quản lý bóng tối" bước vào truyện ma dân gian để lấy tinh chất |
+| **Kẻ Mang Án** | Action RPG | 7 vùng Đại Tội, 14 vũ khí × 7 hệ, Tha hay Giết dẫn tới 8 cái kết |
+
+<p align="center"><img src="assets/div-writing.svg" alt="Design Writing" width="100%"></p>
+
+| Tài liệu | Nội dung |
+|---|---|
+| 📄 [GDD – RUNEBLOCK](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Phân tích thị trường, trụ cột, hệ thống, cân bằng bằng bot, nhật ký vấn đề → cách sửa |
+
+<p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
+
+<p align="center"><img src="assets/tools.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, REAPER, FFmpeg, Claude, itch.io" width="90%"></p>
+
+<p align="center"><img src="assets/div-snake.svg" alt="Hành trình commit" width="100%"></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuanNor/TuanNor/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuanNor/TuanNor/output/snake-light.svg">
+    <img alt="Con rắn ăn các ô commit" src="https://raw.githubusercontent.com/TuanNor/TuanNor/output/snake-dark.svg">
+  </picture>
+</p>
+
+<p align="center"><img src="assets/div-contact.svg" alt="Liên hệ" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/TuanNor"><img src="assets/contact-github.svg" alt="GitHub TuanNor"></a>
+  <a href="https://tuannor.itch.io"><img src="assets/contact-itch.svg" alt="itch.io tuannor"></a>
+</p>
+
+<p align="center"><sub>Góp ý về game luôn được chào đón: mở Issue ở repo của từng game nhé.</sub></p>
