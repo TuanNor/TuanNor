@@ -93,7 +93,7 @@
 <h3 align="center">⚖️ Hai Định Luật</h3>
 
 <p align="center">
-  <a href="https://github.com/TuanNor/hai-dinh-luat">
+  <a href="https://tuannor.itch.io/hai-dinh-luat">
     <img src="assets/haidinhluat_gameplay.gif" alt="Hai Định Luật gameplay: trận đánh theo lượt, niệm phép" width="100%">
   </a>
 </p>
@@ -120,6 +120,7 @@
 
 <p align="center">
   <a href="https://github.com/TuanNor/hai-dinh-luat/releases/latest"><img src="assets/btn-download.svg" alt="Tải demo"></a>
+  <a href="https://tuannor.itch.io/hai-dinh-luat"><img src="assets/btn-itch.svg" alt="Chơi trên itch.io"></a>
   <a href="https://github.com/TuanNor/hai-dinh-luat"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
 </p>
 
