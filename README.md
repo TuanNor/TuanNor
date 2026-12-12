@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer · Boss Designer · Combat Designer · UI/UX Designer · Frontend Developer" width="100%">
+  <img src="assets/header.svg" alt="Tuấn · TuanNor — Game Designer · Boss Designer · Combat Designer · UI/UX Designer" width="100%">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   🎯 <b>Đang tìm vị trí / Open to:</b><br>
-  Game Designer · Boss Designer · Combat Designer · UI/UX Designer · Frontend Developer
+  Game Designer · Boss Designer · Combat Designer · UI/UX Designer
 </p>
 
 <p align="center"><img src="assets/div-featured.svg" alt="Featured Games" width="100%"></p>
@@ -104,6 +104,8 @@
 <p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
 
 <p align="center"><img src="assets/tools.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, REAPER, FFmpeg, Claude, itch.io" width="90%"></p>
+
+<p align="center"><sub>Nhánh phụ: <b>Frontend Developer</b> · <i>Side skill: frontend development</i></sub></p>
 
 <p align="center"><img src="assets/div-snake.svg" alt="Hành trình commit" width="100%"></p>
 
