@@ -24,7 +24,7 @@
   </a>
 </p>
 
-<p align="center"><b>Xếp khối × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.14</p>
+<p align="center"><b>Xếp khối × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.15</p>
 
 <p align="center"><i>Mỗi hàng bạn lấp kín vỡ ra thành một phép thuật: Lửa gây sát thương, Băng dựng khiên, Lá hồi máu, Vàng mang về tiền. Leo 7 hồi của tòa tháp, gom bảo vật, hạ trùm nhiều pha.</i></p>
 

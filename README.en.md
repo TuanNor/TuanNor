@@ -24,7 +24,7 @@
   </a>
 </p>
 
-<p align="center"><b>Block puzzle × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.14</p>
+<p align="center"><b>Block puzzle × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.15</p>
 
 <p align="center"><i>Every line you complete bursts into a spell: Fire deals damage, Ice raises a shield, Leaf heals, Gold brings back money. Climb the 7 acts of the tower, collect relics and take down multi-phase bosses.</i></p>
 
