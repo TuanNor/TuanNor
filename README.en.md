@@ -156,7 +156,7 @@ The design documents are written in Vietnamese.
 
 <p align="center"><img src="assets/div-tools-en.svg" alt="Tools" width="100%"></p>
 
-<p align="center"><img src="assets/tools.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, REAPER, FFmpeg, Claude, itch.io" width="90%"></p>
+<p align="center"><img src="assets/tools-v2.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, Aseprite, Canva, REAPER, FFmpeg, CapCut, Claude, itch.io" width="90%"></p>
 
 <p align="center"><img src="assets/div-snake-en.svg" alt="Commit journey" width="100%"></p>
 

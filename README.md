@@ -154,7 +154,7 @@
 
 <p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
 
-<p align="center"><img src="assets/tools.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, REAPER, FFmpeg, Claude, itch.io" width="90%"></p>
+<p align="center"><img src="assets/tools-v2.svg" alt="Unity, C#, VS Code, Python, Node.js, Git, GitHub, Blender, Figma, Miro, Aseprite, Canva, REAPER, FFmpeg, CapCut, Claude, itch.io" width="90%"></p>
 
 <p align="center"><img src="assets/div-snake.svg" alt="Hành trình commit" width="100%"></p>
 
