@@ -129,24 +129,31 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play-en.svg" alt="Play in your browser" width="100%"></p>
 
-<p align="center">Three prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
+<p align="center">Four prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
 
 <table align="center">
   <tr>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg" alt="Chém Bài (Card Slash): click to play in the browser" width="100%"></a>
       <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài <sub>(Card Slash)</sub></a></b><br><sub>Swipe-slice arcade × deck-building roguelike · Mobile</sub></p>
       <sub>Cards fly up like fruit; one swipe slices them into a poker hand. Collect charms at the night market to break 5 gambling dens across 15 tables.</sub>
     </td>
-    <td valign="top" width="33%">
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg" alt="Né Lời (Dodge the Question): click to play in the browser" width="100%"></a>
       <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời <sub>(Dodge the Question)</sub></a></b><br><sub>One-finger arcade · Mobile</sub></p>
       <sub>Everyone at the table fires awkward questions at you. Flick each one to the relative who loves that topic and let them argue instead. 5 occasions, 15 levels.</sub>
     </td>
-    <td valign="top" width="33%">
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/cover-ke-mang-an.jpg" alt="Kẻ Mang Án: The Crown Tower: click to play in the browser" width="100%"></a>
       <p><a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/icon-ke-mang-an.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ke-mang-an/">Kẻ Mang Án: The Crown Tower</a></b><br><sub>2D action · Keyboard, gamepad, touch</sub></p>
       <sub>Region 1 of the Action RPG in development: parry, swap between 14 weapons, bring down Emperor Aurelian, then choose to Spare or Kill.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng (Overdub): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng <sub>(Overdub)</sub></a></b><br><sub>Rhythm action boss fight · Touch, keyboard</sub></p>
+      <sub>Every 8 seconds your own recording stays and fights the boss beside you, stacking up into a full band. Where you stand now is your formation for the next loop; hits on the same beat become harmony.</sub>
     </td>
   </tr>
 </table>
