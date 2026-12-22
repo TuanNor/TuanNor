@@ -126,6 +126,33 @@
   <a href="https://github.com/TuanNor/hai-dinh-luat"><img src="assets/btn-repo.svg" alt="Xem repo"></a>
 </p>
 
+<!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
+<p align="center"><img src="assets/div-play.svg" alt="Chơi ngay trên web" width="100%"></p>
+
+<p align="center">Ba bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
+
+<table align="center">
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg" alt="Chém Bài: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài</a></b><br><sub>Vuốt chém × roguelike xây bộ bài · Mobile</sub></p>
+      <sub>Bài tung lên như trái cây, vuốt một đường để chém và ghép tay poker. Gom bùa ở chợ đêm để phá 5 sòng, 15 bàn.</sub>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg" alt="Né Lời: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời</a></b><br><sub>Arcade một ngón tay · Mobile</sub></p>
+      <sub>Cả bàn tiệc hỏi dồn bạn. Vuốt hất từng câu hỏi sang người thích đúng chuyện đó để họ cãi nhau thay bạn. 5 dịp, 15 màn.</sub>
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/cover-ke-mang-an.jpg" alt="Kẻ Mang Án: Tháp Vương Miện: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/icon-ke-mang-an.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ke-mang-an/">Kẻ Mang Án: Tháp Vương Miện</a></b><br><sub>Hành động 2D · Bàn phím, tay cầm, cảm ứng</sub></p>
+      <sub>Khu 1 của game Action RPG đang phát triển: đỡ đòn, đổi qua lại 14 vũ khí, hạ hoàng đế Aurelian rồi chọn Tha hoặc Giết.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Dựng cùng công cụ AI. Chém Bài và Né Lời thiết kế cho màn dọc điện thoại.</sub></p>
+
 <p align="center"><img src="assets/div-wip.svg" alt="Đang phát triển" width="100%"></p>
 
 | Game | Thể loại | Một câu |
