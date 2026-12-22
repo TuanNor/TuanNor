@@ -129,7 +129,7 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play.svg" alt="Chơi ngay trên web" width="100%"></p>
 
-<p align="center">Bốn bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
+<p align="center">Bảy bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
 
 <table align="center">
   <tr>
@@ -151,9 +151,31 @@
       <sub>Khu 1 của game Action RPG đang phát triển: đỡ đòn, đổi qua lại 14 vũ khí, hạ hoàng đế Aurelian rồi chọn Tha hoặc Giết.</sub>
     </td>
     <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/cover-ma-thue-nha.jpg" alt="Ma Thuê Nhà: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/icon-ma-thue-nha.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ma-thue-nha/">Ma Thuê Nhà</a></b><br><sub>Hài kinh dị đảo vai · Chuột, cảm ứng</sub></p>
+      <sub>Bạn là con ma phòng trọ, muốn đuổi khách thuê. Khổ nỗi khách không sợ ma, chỉ sợ tiền điện, mất sóng hay người yêu cũ. Quậy đồ trong phòng để dò ra nỗi sợ thật. 6 khách, mỗi khách một luật.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/cover-phien-dich-bay.jpg" alt="Phiên Dịch Bậy: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/icon-phien-dich-bay.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/phien-dich-bay/">Phiên Dịch Bậy</a></b><br><sub>Hài thoại × trí nhớ · Chuột, phím, cảm ứng</sub></p>
+      <sub>Bạn phiên dịch lễ dạm ngõ giữa cô Sáu và vua biển. Dịch thật thì họ lật bàn; dịch bậy thì phải nhớ mình đã bịa gì, vì họ sẽ hỏi lại. 5 buổi, từ dạm ngõ tới phòng sinh.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg" alt="Khoá Kéo: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo</a></b><br><sub>Đồ chơi đã tay · Chuột, cảm ứng</sub></p>
+      <sub>24 cái khoá kéo, mỗi cái một cảm giác tay: kẹt, trơn, giằng co, kéo ra nhạc, tua thời gian. Mở ra mới biết bên trong có gì. Không điểm, không giờ.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng: bấm để chơi trên web" width="100%"></a>
       <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng</a></b><br><sub>Đánh boss theo nhịp · Cảm ứng, bàn phím</sub></p>
       <sub>Cứ 8 giây, bản thu của chính bạn ở lại đánh boss cùng bạn, chồng dần thành cả ban nhạc. Đứng đâu lúc này là xếp đội hình cho vòng sau; đánh cùng phách thì ra hòa âm.</sub>
+    </td>
+    <td valign="middle" align="center" width="50%">
+      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ chín game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (dịch vụ thuê người lạ tới đám tang).</sub>
     </td>
   </tr>
 </table>
@@ -185,6 +207,9 @@
 | **RUNEBLOCK** | [Đọc](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.pdf) | [Đọc](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.pdf) · [Đầy đủ](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Cân bằng bằng bot mô phỏng; nhật ký vấn đề → quyết định qua 14 vòng prototype |
 | **Sâu Sách Sửa Sai** | [Đọc](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.pdf) | [Đọc](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.pdf) | Ngữ pháp 6 ô và 5 luật đọc câu; các quyết định sau playtest |
 | **Hai Định Luật** | [Đọc](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.pdf) | [Đọc](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.pdf) | Mọi luật chơi suy ra từ một nguyên lý thế giới; kết chọn bằng chiêu kết liễu |
+| **Ma Thuê Nhà** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.pdf) | 57 thảm hoạ từ một luật: đúng trò, đúng lúc có người nhìn; màn cuối đảo nghĩa mọi thao tác cũ |
+| **Phiên Dịch Bậy** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Mỗi câu bịa là một món nợ trí nhớ; một thao tác, năm luật dịch; độ khó đo theo mức nhớ của người chơi |
+| **Khoá Kéo** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | Một động tác, 24 cảm giác tay; cách làm cho cái khoá có sức nặng |
 | **Thu Chồng** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | Bản thu của người chơi thành đồng đội; đòn boss gắn vào phách nhạc; độ khó đối chiếu bằng người chơi giả lập |
 | **Kẻ Mang Án** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | Vũ khí đầu gây hệ, vũ khí sau kích nổ; bỏ qua cận thần thì phòng trùm đông hơn; độ khó đối chiếu bằng người chơi giả lập |
 

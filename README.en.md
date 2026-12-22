@@ -129,7 +129,7 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play-en.svg" alt="Play in your browser" width="100%"></p>
 
-<p align="center">Four prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
+<p align="center">Seven prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
 
 <table align="center">
   <tr>
@@ -151,14 +151,36 @@
       <sub>Region 1 of the Action RPG in development: parry, swap between 14 weapons, bring down Emperor Aurelian, then choose to Spare or Kill.</sub>
     </td>
     <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/cover-ma-thue-nha.jpg" alt="Ma Thuê Nhà (The Ghost Rents Too): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/icon-ma-thue-nha.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ma-thue-nha/">Ma Thuê Nhà <sub>(The Ghost Rents Too)</sub></a></b><br><sub>Role-reversal horror comedy · Mouse, touch</sub></p>
+      <sub>You haunt a rented room and want the tenant gone. Trouble is, they don't fear ghosts; they fear the electricity bill, losing signal or an ex. Mess with the room to find the real fear. 6 tenants, each with their own rule.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/cover-phien-dich-bay.jpg" alt="Phiên Dịch Bậy (The Lying Interpreter): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/icon-phien-dich-bay.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/phien-dich-bay/">Phiên Dịch Bậy <sub>(The Lying Interpreter)</sub></a></b><br><sub>Dialogue comedy × memory · Mouse, keys, touch</sub></p>
+      <sub>You interpret at an engagement visit between Auntie Sáu and the King of the Sea. Translate honestly and they flip the table; lie and you must remember every lie, because they will ask again. 5 ceremonies, from proposal to maternity ward.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg" alt="Khoá Kéo (Zipper): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo <sub>(Zipper)</sub></a></b><br><sub>Tactile toy · Mouse, touch</sub></p>
+      <sub>24 zippers, each with its own feel in the hand: one jams, one slips, one fights back, one plays music, one winds time. Open it to see what is inside. No score, no timer.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng (Overdub): click to play in the browser" width="100%"></a>
       <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng <sub>(Overdub)</sub></a></b><br><sub>Rhythm action boss fight · Touch, keyboard</sub></p>
       <sub>Every 8 seconds your own recording stays and fights the boss beside you, stacking up into a full band. Where you stand now is your formation for the next loop; hits on the same beat become harmony.</sub>
     </td>
+    <td valign="middle" align="center" width="50%">
+      <b><a href="https://tuannor.github.io/#choi-ngay">See all nine games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (set traps for a streamer) and Người Lạ Bí Ẩn (a stranger for hire at funerals).</sub>
+    </td>
   </tr>
 </table>
 
-<p align="center"><sub>Built with AI tools. Chém Bài and Né Lời are designed for a portrait phone screen.</sub></p>
+<p align="center"><sub>Built with AI tools. Chém Bài and Né Lời are designed for a portrait phone screen. In-game text is in Vietnamese.</sub></p>
 
 <p align="center"><img src="assets/div-wip-en.svg" alt="In development" width="100%"></p>
 
@@ -187,6 +209,9 @@ The design documents are written in Vietnamese.
 | **RUNEBLOCK** | [Read](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.pdf) | [Read](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.pdf) · [Full](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Balancing with simulation bots; a problem → decision log across 14 prototype rounds |
 | **Sâu Sách Sửa Sai** | [Read](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.pdf) | [Read](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.pdf) | A six-slot grammar with five sentence-reading rules; decisions made after playtests |
 | **Hai Định Luật** | [Read](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.pdf) | [Read](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.pdf) | Every rule derived from one principle about the world; the ending is chosen through the finishing move |
+| **Ma Thuê Nhà** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.pdf) | 57 mishaps from one rule: the right prank while someone is watching; the finale flips the meaning of every action |
+| **Phiên Dịch Bậy** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Every lie is a debt of memory; one action, five translation rules; difficulty measured by how much a player remembers |
+| **Khoá Kéo** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | One gesture, 24 feelings in the hand; how a zipper gets its weight |
 | **Thu Chồng** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | The player's own recordings become allies; boss attacks tied to the beat; difficulty checked with simulated players |
 | **Kẻ Mang Án** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | First weapon applies an element, second one detonates it; bosses you skip come back in the final room; difficulty checked with simulated players |
 
