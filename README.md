@@ -129,9 +129,16 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play.svg" alt="Chơi ngay trên web" width="100%"></p>
 
-<p align="center">Bảy bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
+<p align="center">Tám bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
 
 <table align="center">
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/cover-in-side-darknest.jpg" alt="In Side Darknest: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/icon-in-side-darknest.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/in-side-darknest/">In Side Darknest</a></b><br><sub>Trinh thám suy luận · PC, bàn phím và chuột · Việt và Anh</sub></p>
+      <sub>Thám tử ngủ để dựng lại hiện trường từ lời khai. Câu nào nói dối thì chỗ đó trong giấc mơ bị sai. 3 vụ án, 6 giấc mơ. <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf">Đọc GDD</a></sub>
+    </td>
+  </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài: bấm để chơi trên web" width="100%"></a>
@@ -175,7 +182,7 @@
       <sub>Cứ 8 giây, bản thu của chính bạn ở lại đánh boss cùng bạn, chồng dần thành cả ban nhạc. Đứng đâu lúc này là xếp đội hình cho vòng sau; đánh cùng phách thì ra hòa âm.</sub>
     </td>
     <td valign="middle" align="center" width="50%">
-      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ chín game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (dịch vụ thuê người lạ tới đám tang).</sub>
+      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ mười game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (dịch vụ thuê người lạ tới đám tang).</sub>
     </td>
   </tr>
 </table>
@@ -207,6 +214,7 @@
 | **RUNEBLOCK** | [Đọc](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.pdf) | [Đọc](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.pdf) · [Đầy đủ](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Cân bằng bằng bot mô phỏng; nhật ký vấn đề → quyết định qua 14 vòng prototype |
 | **Sâu Sách Sửa Sai** | [Đọc](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.pdf) | [Đọc](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.pdf) | Ngữ pháp 6 ô và 5 luật đọc câu; các quyết định sau playtest |
 | **Hai Định Luật** | [Đọc](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.pdf) | [Đọc](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.pdf) | Mọi luật chơi suy ra từ một nguyên lý thế giới; kết chọn bằng chiêu kết liễu |
+| **In Side Darknest** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf) | Một lời dối đi từ câu khai tới chỗ sai trong giấc mơ; vụ án được kiểm là luôn giải được |
 | **Ma Thuê Nhà** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.pdf) | 57 thảm hoạ từ một luật: đúng trò, đúng lúc có người nhìn; màn cuối đảo nghĩa mọi thao tác cũ |
 | **Phiên Dịch Bậy** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Mỗi câu bịa là một món nợ trí nhớ; một thao tác, năm luật dịch; độ khó đo theo mức nhớ của người chơi |
 | **Khoá Kéo** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | Một động tác, 24 cảm giác tay; cách làm cho cái khoá có sức nặng |
