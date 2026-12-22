@@ -129,9 +129,16 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play-en.svg" alt="Play in your browser" width="100%"></p>
 
-<p align="center">Seven prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
+<p align="center">Eight prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
 
 <table align="center">
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/cover-in-side-darknest.jpg" alt="In Side Darknest: click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/icon-in-side-darknest.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/in-side-darknest/">In Side Darknest</a></b><br><sub>Deduction mystery · PC, keyboard and mouse · Vietnamese and English</sub></p>
+      <sub>A detective sleeps to rebuild the crime scene from testimony. Wherever someone lied, the dream is wrong. 3 cases, 6 dreams. <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf">Read the GDD</a></sub>
+    </td>
+  </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài (Card Slash): click to play in the browser" width="100%"></a>
@@ -175,7 +182,7 @@
       <sub>Every 8 seconds your own recording stays and fights the boss beside you, stacking up into a full band. Where you stand now is your formation for the next loop; hits on the same beat become harmony.</sub>
     </td>
     <td valign="middle" align="center" width="50%">
-      <b><a href="https://tuannor.github.io/#choi-ngay">See all nine games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (set traps for a streamer) and Người Lạ Bí Ẩn (a stranger for hire at funerals).</sub>
+      <b><a href="https://tuannor.github.io/#choi-ngay">See all ten games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (set traps for a streamer) and Người Lạ Bí Ẩn (a stranger for hire at funerals).</sub>
     </td>
   </tr>
 </table>
@@ -209,6 +216,7 @@ The design documents are written in Vietnamese.
 | **RUNEBLOCK** | [Read](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/Pitch_RUNEBLOCK.pdf) | [Read](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.md) · [PDF](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_RUNEBLOCK_portfolio.pdf) · [Full](https://github.com/TuanNor/runeblock/blob/main/docs/GDD_Runeblock.md) | Balancing with simulation bots; a problem → decision log across 14 prototype rounds |
 | **Sâu Sách Sửa Sai** | [Read](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/Pitch_SauSachSuaSai.pdf) | [Read](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.md) · [PDF](https://github.com/TuanNor/sau-sach-sua-sai/blob/main/docs/GDD_SauSachSuaSai_portfolio.pdf) | A six-slot grammar with five sentence-reading rules; decisions made after playtests |
 | **Hai Định Luật** | [Read](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/Pitch_HaiDinhLuat.pdf) | [Read](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.md) · [PDF](https://github.com/TuanNor/hai-dinh-luat/blob/main/docs/GDD_HaiDinhLuat_portfolio.pdf) | Every rule derived from one principle about the world; the ending is chosen through the finishing move |
+| **In Side Darknest** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf) | How one lie travels from testimony to a flaw in the dream; every case is checked to be solvable |
 | **Ma Thuê Nhà** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.pdf) | 57 mishaps from one rule: the right prank while someone is watching; the finale flips the meaning of every action |
 | **Phiên Dịch Bậy** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Every lie is a debt of memory; one action, five translation rules; difficulty measured by how much a player remembers |
 | **Khoá Kéo** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | One gesture, 24 feelings in the hand; how a zipper gets its weight |
