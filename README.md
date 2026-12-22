@@ -134,13 +134,13 @@
 <table align="center">
   <tr>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg" alt="Chém Bài: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài</a></b><br><sub>Vuốt chém × roguelike xây bộ bài · Mobile</sub></p>
+      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài</a></b><br><sub>Vuốt chém × roguelike xây bộ bài · Mobile</sub></p>
       <sub>Bài tung lên như trái cây, vuốt một đường để chém và ghép tay poker. Gom bùa ở chợ đêm để phá 5 sòng, 15 bàn.</sub>
     </td>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg" alt="Né Lời: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời</a></b><br><sub>Arcade một ngón tay · Mobile</sub></p>
+      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg?v=2" alt="Né Lời: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời</a></b><br><sub>Arcade một ngón tay · Mobile</sub></p>
       <sub>Cả bàn tiệc hỏi dồn bạn. Vuốt hất từng câu hỏi sang người thích đúng chuyện đó để họ cãi nhau thay bạn. 5 dịp, 15 màn.</sub>
     </td>
   </tr>
