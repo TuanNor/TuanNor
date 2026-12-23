@@ -129,7 +129,7 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play.svg" alt="Chơi ngay trên web" width="100%"></p>
 
-<p align="center">Tám bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
+<p align="center">Chín bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
 
 <table align="center">
   <tr>
@@ -170,7 +170,7 @@
       <sub>Bạn phiên dịch lễ dạm ngõ giữa cô Sáu và vua biển. Dịch thật thì họ lật bàn; dịch bậy thì phải nhớ mình đã bịa gì, vì họ sẽ hỏi lại. 5 buổi, từ dạm ngõ tới phòng sinh.</sub>
     </td>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg" alt="Khoá Kéo: bấm để chơi trên web" width="100%"></a>
+      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg?v=2" alt="Khoá Kéo: bấm để chơi trên web" width="100%"></a>
       <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo</a></b><br><sub>Đồ chơi đã tay · Chuột, cảm ứng</sub></p>
       <sub>24 cái khoá kéo, mỗi cái một cảm giác tay: kẹt, trơn, giằng co, kéo ra nhạc, tua thời gian. Mở ra mới biết bên trong có gì. Không điểm, không giờ.</sub>
     </td>
@@ -181,8 +181,15 @@
       <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng</a></b><br><sub>Đánh boss theo nhịp · Cảm ứng, bàn phím</sub></p>
       <sub>Cứ 8 giây, bản thu của chính bạn ở lại đánh boss cùng bạn, chồng dần thành cả ban nhạc. Đứng đâu lúc này là xếp đội hình cho vòng sau; đánh cùng phách thì ra hòa âm.</sub>
     </td>
-    <td valign="middle" align="center" width="50%">
-      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ mười game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (dịch vụ thuê người lạ tới đám tang).</sub>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/cover-ca-pho-chiu.jpg" alt="Cả Phố Chịu: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/icon-ca-pho-chiu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ca-pho-chiu/">Cả Phố Chịu</a></b><br><sub>Giải đố hài · Chuột, phím, cảm ứng</sub></p>
+      <sub>Bạn giữ tiệm cho mượn bảo bối. Mỗi món bẻ một luật vật lý, mà một người mượn thì cả phố cùng chịu. Tìm cách đặt món để ai cũng chịu được. 24 ngày, 7 món, 8 tai nạn khi hai luật va nhau.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle" align="center" colspan="2">
+      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ mười một game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (dịch vụ thuê người lạ tới đám tang).</sub>
     </td>
   </tr>
 </table>
@@ -219,6 +226,7 @@
 | **Phiên Dịch Bậy** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Mỗi câu bịa là một món nợ trí nhớ; một thao tác, năm luật dịch; độ khó đo theo mức nhớ của người chơi |
 | **Khoá Kéo** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | Một động tác, 24 cảm giác tay; cách làm cho cái khoá có sức nặng |
 | **Thu Chồng** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | Bản thu của người chơi thành đồng đội; đòn boss gắn vào phách nhạc; độ khó đối chiếu bằng người chơi giả lập |
+| **Cả Phố Chịu** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.pdf) | Hai luật va nhau đẻ ra chuyện thứ ba; chia đôi con phố nâng 128 cách đặt lên 972 mà không thêm món nào; mọi ngày đều qua máy giải |
 | **Kẻ Mang Án** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | Vũ khí đầu gây hệ, vũ khí sau kích nổ; bỏ qua cận thần thì phòng trùm đông hơn; độ khó đối chiếu bằng người chơi giả lập |
 
 <p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
