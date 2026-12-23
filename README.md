@@ -168,9 +168,9 @@
       <sub>Bạn phiên dịch lễ dạm ngõ giữa cô Sáu và vua biển. Dịch thật thì họ lật bàn; dịch bậy thì phải nhớ mình đã bịa gì, vì họ sẽ hỏi lại. 5 buổi, từ dạm ngõ tới phòng sinh.</sub>
     </td>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg?v=2" alt="Khoá Kéo: bấm để chơi trên web" width="100%"></a>
+      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg?v=3" alt="Khoá Kéo: bấm để chơi trên web" width="100%"></a>
       <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo</a></b><br><sub>Đồ chơi đã tay · <b>PC + Mobile</b> · Chuột, cảm ứng, điện thoại nên xoay ngang</sub></p>
-      <sub>24 cái khoá kéo, mỗi cái một cảm giác tay: kẹt, trơn, giằng co, kéo ra nhạc, tua thời gian. Mở ra mới biết bên trong có gì. Không điểm, không giờ.</sub>
+      <sub>24 cái khoá kéo, mỗi cái một cảm giác tay và giấu hai chuyện: kéo kiểu nào thì ra chuyện nấy. Câu đùa lúc khoá mở ra là manh mối cho cách kéo thứ hai. Có sổ ghi 48 chuyện và một khoá ẩn. Không điểm, không giờ.</sub>
     </td>
   </tr>
   <tr>
@@ -239,7 +239,7 @@
 | **In Side Darknest** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf) | Một lời dối đi từ câu khai tới chỗ sai trong giấc mơ; vụ án được kiểm là luôn giải được |
 | **Ma Thuê Nhà** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ma-thue-nha/docs/GDD_MaThueNha.pdf) | 57 thảm hoạ từ một luật: đúng trò, đúng lúc có người nhìn; màn cuối đảo nghĩa mọi thao tác cũ |
 | **Phiên Dịch Bậy** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Mỗi câu bịa là một món nợ trí nhớ; một thao tác, năm luật dịch; độ khó đo theo mức nhớ của người chơi |
-| **Khoá Kéo** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | Một động tác, 24 cảm giác tay; cách làm cho cái khoá có sức nặng |
+| **Khoá Kéo** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | Một động tác, hai chuyện trong mỗi khoá: câu đùa là manh mối cho cách kéo thứ hai; cách làm cho cái khoá có sức nặng |
 | **Thu Chồng** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | Bản thu của người chơi thành đồng đội; đòn boss gắn vào phách nhạc; độ khó đối chiếu bằng người chơi giả lập |
 | **Cả Phố Chịu** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.pdf) | Hai luật va nhau đẻ ra chuyện thứ ba; chia đôi con phố nâng 128 cách đặt lên 972 mà không thêm món nào; mọi ngày đều qua máy giải |
 | **Kẻ Mang Án** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | Vũ khí đầu gây hệ, vũ khí sau kích nổ; bỏ qua cận thần thì phòng trùm đông hơn; độ khó đối chiếu bằng người chơi giả lập |
