@@ -24,7 +24,7 @@
   </a>
 </p>
 
-<p align="center"><b>Xếp khối × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.15</p>
+<p align="center"><b>Xếp khối × Roguelite</b> · Unity 6 (2D URP) · PC (Windows) · Demo v0.15</p>
 
 <p align="center"><i>Mỗi hàng bạn lấp kín vỡ ra thành một phép thuật: Lửa gây sát thương, Băng dựng khiên, Lá hồi máu, Vàng mang về tiền. Leo 7 hồi của tòa tháp, gom bảo vật, hạ trùm nhiều pha.</i></p>
 
@@ -62,7 +62,7 @@
   </a>
 </p>
 
-<p align="center"><b>Hành động × Giải đố chữ</b> · Unity 6 (2D URP) · Windows · Demo v0.1 · TTLG</p>
+<p align="center"><b>Hành động × Giải đố chữ</b> · Unity 6 (2D URP) · PC (Windows) · Demo v0.1 · TTLG</p>
 
 <p align="center"><i>Truyện cổ tích Việt Nam bị viết sai. Bạn là Mọt, con sâu sách cầm bút lông: chém đúng một chữ thì nghĩa của câu đổi, và thế giới đổi theo. Mỗi truyện có 3 cái kết tùy chữ bạn chém hay giữ.</i></p>
 
@@ -100,7 +100,7 @@
   </a>
 </p>
 
-<p align="center"><b>RPG theo lượt · Pixel art</b> · Unity 6 · Windows · Bản demo</p>
+<p align="center"><b>RPG theo lượt · Pixel art</b> · Unity 6 · PC (Windows) · Bản demo</p>
 
 <p align="center"><i>Ở Học Đô Arcadia, thực tại nghe theo lời khẳng định nào vững nhất: khoa học mạnh dần khi được quan sát, ma thuật chỉ mạnh khi chưa ai nhìn thấu. Viết luật lên sân đấu, niệm phép, và chọn định luật nào được ở lại.</i></p>
 
@@ -133,68 +133,83 @@
 
 <table align="center">
   <tr>
-    <td valign="top" colspan="2">
-      <a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/cover-in-side-darknest.jpg" alt="In Side Darknest: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/icon-in-side-darknest.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/in-side-darknest/">In Side Darknest</a></b><br><sub>Trinh thám suy luận · PC, bàn phím và chuột · Việt và Anh</sub></p>
-      <sub>Thám tử ngủ để dựng lại hiện trường từ lời khai. Câu nào nói dối thì chỗ đó trong giấc mơ bị sai. 3 vụ án, 6 giấc mơ. <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf">Đọc GDD</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài</a></b><br><sub>Vuốt chém × roguelike xây bộ bài · Mobile · <a href="https://tuannor.github.io/chem-bai/thiet-ke/">Tài liệu thiết kế</a></sub></p>
-      <sub>Bài tung lên như trái cây, vuốt một đường để chém và ghép tay poker. Gom bùa ở chợ đêm để phá 5 sòng, 15 bàn.</sub>
-    </td>
-    <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg?v=2" alt="Né Lời: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời</a></b><br><sub>Arcade một ngón tay · Mobile · <a href="https://tuannor.github.io/ne-loi/thiet-ke/">Tài liệu thiết kế</a></sub></p>
-      <sub>Cả bàn tiệc hỏi dồn bạn. Vuốt hất từng câu hỏi sang người thích đúng chuyện đó để họ cãi nhau thay bạn. 5 dịp, 15 màn.</sub>
+    <td colspan="2" align="center">
+      <b>PC + Mobile</b><br><sub>Chơi tốt trên cả máy tính và điện thoại</sub>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/cover-ke-mang-an.jpg" alt="Kẻ Mang Án: Tháp Vương Miện: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/icon-ke-mang-an.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ke-mang-an/">Kẻ Mang Án: Tháp Vương Miện</a></b><br><sub>Hành động 2D · Bàn phím, tay cầm, cảm ứng</sub></p>
+      <p><a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/icon-ke-mang-an.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ke-mang-an/">Kẻ Mang Án: Tháp Vương Miện</a></b><br><sub>Hành động 2D · <b>PC + Mobile</b> · Bàn phím, tay cầm, cảm ứng</sub></p>
       <sub>Khu 1 của game Action RPG đang phát triển: đỡ đòn, đổi qua lại 14 vũ khí, hạ hoàng đế Aurelian rồi chọn Tha hoặc Giết.</sub>
     </td>
     <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng</a></b><br><sub>Đánh boss theo nhịp · <b>PC + Mobile</b> · Cảm ứng, bàn phím</sub></p>
+      <sub>Cứ 8 giây, bản thu của chính bạn ở lại đánh boss cùng bạn, chồng dần thành cả ban nhạc. Đứng đâu lúc này là xếp đội hình cho vòng sau; đánh cùng phách thì ra hòa âm.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/cover-ca-pho-chiu.jpg" alt="Cả Phố Chịu: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/icon-ca-pho-chiu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ca-pho-chiu/">Cả Phố Chịu</a></b><br><sub>Giải đố hài · <b>PC + Mobile</b> · Chuột, phím, cảm ứng</sub></p>
+      <sub>Bạn giữ tiệm cho mượn bảo bối. Mỗi món bẻ một luật vật lý, mà một người mượn thì cả phố cùng chịu. Tìm cách đặt món để ai cũng chịu được. 24 ngày, 7 món, 8 tai nạn khi hai luật va nhau.</sub>
+    </td>
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/cover-ma-thue-nha.jpg" alt="Ma Thuê Nhà: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/icon-ma-thue-nha.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ma-thue-nha/">Ma Thuê Nhà</a></b><br><sub>Hài kinh dị đảo vai · Chuột, cảm ứng</sub></p>
+      <p><a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/icon-ma-thue-nha.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ma-thue-nha/">Ma Thuê Nhà</a></b><br><sub>Hài kinh dị đảo vai · <b>PC + Mobile</b> · Chuột, cảm ứng, điện thoại nên xoay ngang</sub></p>
       <sub>Bạn là con ma phòng trọ, muốn đuổi khách thuê. Khổ nỗi khách không sợ ma, chỉ sợ tiền điện, mất sóng hay người yêu cũ. Quậy đồ trong phòng để dò ra nỗi sợ thật. 6 khách, mỗi khách một luật.</sub>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/cover-phien-dich-bay.jpg" alt="Phiên Dịch Bậy: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/icon-phien-dich-bay.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/phien-dich-bay/">Phiên Dịch Bậy</a></b><br><sub>Hài thoại × trí nhớ · Chuột, phím, cảm ứng</sub></p>
+      <p><a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/icon-phien-dich-bay.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/phien-dich-bay/">Phiên Dịch Bậy</a></b><br><sub>Hài thoại × trí nhớ · <b>PC + Mobile</b> · Chuột, phím, cảm ứng, điện thoại nên xoay ngang</sub></p>
       <sub>Bạn phiên dịch lễ dạm ngõ giữa cô Sáu và vua biển. Dịch thật thì họ lật bàn; dịch bậy thì phải nhớ mình đã bịa gì, vì họ sẽ hỏi lại. 5 buổi, từ dạm ngõ tới phòng sinh.</sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg?v=2" alt="Khoá Kéo: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo</a></b><br><sub>Đồ chơi đã tay · Chuột, cảm ứng</sub></p>
+      <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo</a></b><br><sub>Đồ chơi đã tay · <b>PC + Mobile</b> · Chuột, cảm ứng, điện thoại nên xoay ngang</sub></p>
       <sub>24 cái khoá kéo, mỗi cái một cảm giác tay: kẹt, trơn, giằng co, kéo ra nhạc, tua thời gian. Mở ra mới biết bên trong có gì. Không điểm, không giờ.</sub>
     </td>
   </tr>
   <tr>
+    <td colspan="2" align="center">
+      <b>Mobile</b><br><sub>Thiết kế cho điện thoại cầm dọc, mở trên PC thì dùng chuột</sub>
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng</a></b><br><sub>Đánh boss theo nhịp · Cảm ứng, bàn phím</sub></p>
-      <sub>Cứ 8 giây, bản thu của chính bạn ở lại đánh boss cùng bạn, chồng dần thành cả ban nhạc. Đứng đâu lúc này là xếp đội hình cho vòng sau; đánh cùng phách thì ra hòa âm.</sub>
+      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài</a></b><br><sub>Vuốt chém × roguelike xây bộ bài · <b>Mobile</b> · <a href="https://tuannor.github.io/chem-bai/thiet-ke/">Tài liệu thiết kế</a></sub></p>
+      <sub>Bài tung lên như trái cây, vuốt một đường để chém và ghép tay poker. Gom bùa ở chợ đêm để phá 5 sòng, 15 bàn.</sub>
     </td>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/cover-ca-pho-chiu.jpg" alt="Cả Phố Chịu: bấm để chơi trên web" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/icon-ca-pho-chiu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ca-pho-chiu/">Cả Phố Chịu</a></b><br><sub>Giải đố hài · Chuột, phím, cảm ứng</sub></p>
-      <sub>Bạn giữ tiệm cho mượn bảo bối. Mỗi món bẻ một luật vật lý, mà một người mượn thì cả phố cùng chịu. Tìm cách đặt món để ai cũng chịu được. 24 ngày, 7 món, 8 tai nạn khi hai luật va nhau.</sub>
+      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg?v=2" alt="Né Lời: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời</a></b><br><sub>Arcade một ngón tay · <b>Mobile</b> · <a href="https://tuannor.github.io/ne-loi/thiet-ke/">Tài liệu thiết kế</a></sub></p>
+      <sub>Cả bàn tiệc hỏi dồn bạn. Vuốt hất từng câu hỏi sang người thích đúng chuyện đó để họ cãi nhau thay bạn. 5 dịp, 15 màn.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>PC</b><br><sub>Cần bàn phím và chuột</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/cover-in-side-darknest.jpg" alt="In Side Darknest: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/icon-in-side-darknest.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/in-side-darknest/">In Side Darknest</a></b><br><sub>Trinh thám suy luận · <b>PC</b> · bàn phím và chuột · Việt và Anh</sub></p>
+      <sub>Thám tử ngủ để dựng lại hiện trường từ lời khai. Câu nào nói dối thì chỗ đó trong giấc mơ bị sai. 3 vụ án, 6 giấc mơ. <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf">Đọc GDD</a></sub>
     </td>
   </tr>
   <tr>
     <td valign="middle" align="center" colspan="2">
-      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ mười một game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (dịch vụ thuê người lạ tới đám tang).</sub>
+      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ mười một game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (PC, đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (PC + Mobile, dịch vụ thuê người lạ tới đám tang).</sub>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Dựng cùng công cụ AI. Chém Bài và Né Lời thiết kế cho màn dọc điện thoại.</sub></p>
+<p align="center"><sub>Dựng cùng công cụ AI.</sub></p>
 
 <p align="center"><img src="assets/div-wip.svg" alt="Đang phát triển" width="100%"></p>
 
