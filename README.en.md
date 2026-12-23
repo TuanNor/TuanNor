@@ -24,7 +24,7 @@
   </a>
 </p>
 
-<p align="center"><b>Block puzzle × Roguelite</b> · Unity 6 (2D URP) · Windows · Demo v0.15</p>
+<p align="center"><b>Block puzzle × Roguelite</b> · Unity 6 (2D URP) · PC (Windows) · Demo v0.15</p>
 
 <p align="center"><i>Every line you complete bursts into a spell: Fire deals damage, Ice raises a shield, Leaf heals, Gold brings back money. Climb the 7 acts of the tower, collect relics and take down multi-phase bosses.</i></p>
 
@@ -62,7 +62,7 @@
   </a>
 </p>
 
-<p align="center"><b>Action × Word puzzle</b> · Unity 6 (2D URP) · Windows · Demo v0.1 · TTLG</p>
+<p align="center"><b>Action × Word puzzle</b> · Unity 6 (2D URP) · PC (Windows) · Demo v0.1 · TTLG</p>
 
 <p align="center"><i>Vietnamese fairy tales have been written wrong. You are Mọt, a bookworm with a calligraphy brush: slash the right word and the meaning of the sentence changes, and the world changes with it. Each tale has 3 endings depending on which words you cut or keep.</i></p>
 
@@ -100,7 +100,7 @@
   </a>
 </p>
 
-<p align="center"><b>Turn-based RPG · Pixel art</b> · Unity 6 · Windows · Demo</p>
+<p align="center"><b>Turn-based RPG · Pixel art</b> · Unity 6 · PC (Windows) · Demo</p>
 
 <p align="center"><i>In the Academy City of Arcadia, reality obeys whichever claim about it is most certain: science grows stronger the more it is observed, magic is strong only while no one sees through it. Write rules onto the battlefield, chant spells, and choose which law gets to stay.</i></p>
 
@@ -133,68 +133,83 @@
 
 <table align="center">
   <tr>
-    <td valign="top" colspan="2">
-      <a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/cover-in-side-darknest.jpg" alt="In Side Darknest: click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/icon-in-side-darknest.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/in-side-darknest/">In Side Darknest</a></b><br><sub>Deduction mystery · PC, keyboard and mouse · Vietnamese and English</sub></p>
-      <sub>A detective sleeps to rebuild the crime scene from testimony. Wherever someone lied, the dream is wrong. 3 cases, 6 dreams. <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf">Read the GDD</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài (Card Slash): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài <sub>(Card Slash)</sub></a></b><br><sub>Swipe-slice arcade × deck-building roguelike · Mobile · <a href="https://tuannor.github.io/chem-bai/thiet-ke/">Design document (Vietnamese)</a></sub></p>
-      <sub>Cards fly up like fruit; one swipe slices them into a poker hand. Collect charms at the night market to break 5 gambling dens across 15 tables.</sub>
-    </td>
-    <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg?v=2" alt="Né Lời (Dodge the Question): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời <sub>(Dodge the Question)</sub></a></b><br><sub>One-finger arcade · Mobile · <a href="https://tuannor.github.io/ne-loi/thiet-ke/">Design document (Vietnamese)</a></sub></p>
-      <sub>Everyone at the table fires awkward questions at you. Flick each one to the relative who loves that topic and let them argue instead. 5 occasions, 15 levels.</sub>
+    <td colspan="2" align="center">
+      <b>PC + Mobile</b><br><sub>Play on either a computer or a phone</sub>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/cover-ke-mang-an.jpg" alt="Kẻ Mang Án: The Crown Tower: click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/icon-ke-mang-an.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ke-mang-an/">Kẻ Mang Án: The Crown Tower</a></b><br><sub>2D action · Keyboard, gamepad, touch</sub></p>
+      <p><a href="https://tuannor.github.io/ke-mang-an/"><img src="assets/play/icon-ke-mang-an.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ke-mang-an/">Kẻ Mang Án: The Crown Tower</a></b><br><sub>2D action · <b>PC + Mobile</b> · Keyboard, gamepad, touch</sub></p>
       <sub>Region 1 of the Action RPG in development: parry, swap between 14 weapons, bring down Emperor Aurelian, then choose to Spare or Kill.</sub>
     </td>
     <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng (Overdub): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng <sub>(Overdub)</sub></a></b><br><sub>Rhythm action boss fight · <b>PC + Mobile</b> · Touch, keyboard</sub></p>
+      <sub>Every 8 seconds your own recording stays and fights the boss beside you, stacking up into a full band. Where you stand now is your formation for the next loop; hits on the same beat become harmony.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/cover-ca-pho-chiu.jpg" alt="Cả Phố Chịu (The Whole Street): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/icon-ca-pho-chiu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ca-pho-chiu/">Cả Phố Chịu <sub>(The Whole Street)</sub></a></b><br><sub>Logic puzzle comedy · <b>PC + Mobile</b> · Mouse, keys, touch</sub></p>
+      <sub>You run a shop that lends out impossible gadgets. Each one bends a law of physics, and the whole street has to live with it. Find the mix everyone can stand. 24 days, 7 gadgets, 8 accidents when two laws collide.</sub>
+    </td>
+    <td valign="top" width="50%">
       <a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/cover-ma-thue-nha.jpg" alt="Ma Thuê Nhà (The Ghost Rents Too): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/icon-ma-thue-nha.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ma-thue-nha/">Ma Thuê Nhà <sub>(The Ghost Rents Too)</sub></a></b><br><sub>Role-reversal horror comedy · Mouse, touch</sub></p>
+      <p><a href="https://tuannor.github.io/ma-thue-nha/"><img src="assets/play/icon-ma-thue-nha.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ma-thue-nha/">Ma Thuê Nhà <sub>(The Ghost Rents Too)</sub></a></b><br><sub>Role-reversal horror comedy · <b>PC + Mobile</b> · Mouse, touch; turn your phone sideways</sub></p>
       <sub>You haunt a rented room and want the tenant gone. Trouble is, they don't fear ghosts; they fear the electricity bill, losing signal or an ex. Mess with the room to find the real fear. 6 tenants, each with their own rule.</sub>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/cover-phien-dich-bay.jpg" alt="Phiên Dịch Bậy (The Lying Interpreter): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/icon-phien-dich-bay.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/phien-dich-bay/">Phiên Dịch Bậy <sub>(The Lying Interpreter)</sub></a></b><br><sub>Dialogue comedy × memory · Mouse, keys, touch</sub></p>
+      <p><a href="https://tuannor.github.io/phien-dich-bay/"><img src="assets/play/icon-phien-dich-bay.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/phien-dich-bay/">Phiên Dịch Bậy <sub>(The Lying Interpreter)</sub></a></b><br><sub>Dialogue comedy × memory · <b>PC + Mobile</b> · Mouse, keys, touch; turn your phone sideways</sub></p>
       <sub>You interpret at an engagement visit between Auntie Sáu and the King of the Sea. Translate honestly and they flip the table; lie and you must remember every lie, because they will ask again. 5 ceremonies, from proposal to maternity ward.</sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg?v=2" alt="Khoá Kéo (Zipper): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo <sub>(Zipper)</sub></a></b><br><sub>Tactile toy · Mouse, touch</sub></p>
+      <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo <sub>(Zipper)</sub></a></b><br><sub>Tactile toy · <b>PC + Mobile</b> · Mouse, touch; turn your phone sideways</sub></p>
       <sub>24 zippers, each with its own feel in the hand: one jams, one slips, one fights back, one plays music, one winds time. Open it to see what is inside. No score, no timer.</sub>
     </td>
   </tr>
   <tr>
+    <td colspan="2" align="center">
+      <b>Mobile</b><br><sub>Designed for a phone held upright; use the mouse on PC</sub>
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/cover-thu-chong.jpg" alt="Thu Chồng (Overdub): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng <sub>(Overdub)</sub></a></b><br><sub>Rhythm action boss fight · Touch, keyboard</sub></p>
-      <sub>Every 8 seconds your own recording stays and fights the boss beside you, stacking up into a full band. Where you stand now is your formation for the next loop; hits on the same beat become harmony.</sub>
+      <a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/cover-chem-bai.jpg?v=2" alt="Chém Bài (Card Slash): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/chem-bai/"><img src="assets/play/icon-chem-bai.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chem-bai/">Chém Bài <sub>(Card Slash)</sub></a></b><br><sub>Swipe-slice arcade × deck-building roguelike · <b>Mobile</b> · <a href="https://tuannor.github.io/chem-bai/thiet-ke/">Design document (Vietnamese)</a></sub></p>
+      <sub>Cards fly up like fruit; one swipe slices them into a poker hand. Collect charms at the night market to break 5 gambling dens across 15 tables.</sub>
     </td>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/cover-ca-pho-chiu.jpg" alt="Cả Phố Chịu (The Whole Street): click to play in the browser" width="100%"></a>
-      <p><a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/icon-ca-pho-chiu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ca-pho-chiu/">Cả Phố Chịu <sub>(The Whole Street)</sub></a></b><br><sub>Logic puzzle comedy · Mouse, keys, touch</sub></p>
-      <sub>You run a shop that lends out impossible gadgets. Each one bends a law of physics, and the whole street has to live with it. Find the mix everyone can stand. 24 days, 7 gadgets, 8 accidents when two laws collide.</sub>
+      <a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/cover-ne-loi.jpg?v=2" alt="Né Lời (Dodge the Question): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ne-loi/"><img src="assets/play/icon-ne-loi.png?v=2" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ne-loi/">Né Lời <sub>(Dodge the Question)</sub></a></b><br><sub>One-finger arcade · <b>Mobile</b> · <a href="https://tuannor.github.io/ne-loi/thiet-ke/">Design document (Vietnamese)</a></sub></p>
+      <sub>Everyone at the table fires awkward questions at you. Flick each one to the relative who loves that topic and let them argue instead. 5 occasions, 15 levels.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>PC</b><br><sub>Needs a keyboard and mouse</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/cover-in-side-darknest.jpg" alt="In Side Darknest: click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/in-side-darknest/"><img src="assets/play/icon-in-side-darknest.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/in-side-darknest/">In Side Darknest</a></b><br><sub>Deduction mystery · <b>PC</b> · keyboard and mouse · Vietnamese and English</sub></p>
+      <sub>A detective sleeps to rebuild the crime scene from testimony. Wherever someone lied, the dream is wrong. 3 cases, 6 dreams. <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/in-side-darknest/docs/GDD_InSideDarknest.pdf">Read the GDD</a></sub>
     </td>
   </tr>
   <tr>
     <td valign="middle" align="center" colspan="2">
-      <b><a href="https://tuannor.github.io/#choi-ngay">See all eleven games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (set traps for a streamer) and Người Lạ Bí Ẩn (a stranger for hire at funerals).</sub>
+      <b><a href="https://tuannor.github.io/#choi-ngay">See all eleven games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (PC; set traps for a streamer) and Người Lạ Bí Ẩn (PC + Mobile; a stranger for hire at funerals).</sub>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Built with AI tools. Chém Bài and Né Lời are designed for a portrait phone screen. In-game text is in Vietnamese.</sub></p>
+<p align="center"><sub>Built with AI tools. In-game text is in Vietnamese.</sub></p>
 
 <p align="center"><img src="assets/div-wip-en.svg" alt="In development" width="100%"></p>
 
