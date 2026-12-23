@@ -129,7 +129,7 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play-en.svg" alt="Play in your browser" width="100%"></p>
 
-<p align="center">Nine prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
+<p align="center">Fourteen prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
 
 <table align="center">
   <tr>
@@ -191,6 +191,37 @@
     </td>
   </tr>
   <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/chay-mua/"><img src="assets/play/cover-chay-mua.jpg" alt="Chạy Mưa (Beat the Rain): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/chay-mua/"><img src="assets/play/icon-chay-mua.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chay-mua/">Chạy Mưa</a></b> · <i>Beat the Rain</i><br><sub>One-finger arcade · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/chay-mua/docs/GDD_ChayMua.pdf">GDD (Vietnamese)</a></sub></p>
+      <sub>Hang laundry on a rooftop line, then yank it all down in one swipe before the storm. Heavy clothes sag the line, matching outfits pay a bonus, and the patch of sun keeps moving. 20 days plus an endless mode.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/gianh-chan/"><img src="assets/play/cover-gianh-chan.jpg" alt="Giành Chăn (Blanket Thief): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/gianh-chan/"><img src="assets/play/icon-gianh-chan.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/gianh-chan/">Giành Chăn</a></b> · <i>Blanket Thief</i><br><sub>Two players on one phone · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/gianh-chan/docs/GDD_GianhChan.pdf">GDD (Vietnamese)</a></sub></p>
+      <sub>Two sleepers, one blanket. Pull slowly and stay quiet, or yank and risk waking the other. Time it with passing trucks, or let go at the right moment so your rival overpulls. 10 opponents in solo mode.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/cuoi-len-nao/"><img src="assets/play/cover-cuoi-len-nao.jpg" alt="Cười Lên Nào! (Say Cheese!): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/cuoi-len-nao/"><img src="assets/play/icon-cuoi-len-nao.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/cuoi-len-nao/">Cười Lên Nào!</a></b> · <i>Say Cheese!</i><br><sub>Physics comedy puzzle · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/cuoi-len-nao/docs/GDD_CuoiLenNao.pdf">GDD (Vietnamese)</a></sub></p>
+      <sub>You are the family photographer: drag and toss everyone into frame. Each relative wants something, often the opposite of the next one. You get a single shot. 24 photos, an album and an endless mode.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/tiem-bang-cu/"><img src="assets/play/cover-tiem-bang-cu.jpg" alt="Tiệm Băng Cũ (The Old Tape Shop): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/tiem-bang-cu/"><img src="assets/play/icon-tiem-bang-cu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/tiem-bang-cu/">Tiệm Băng Cũ</a></b> · <i>The Old Tape Shop</i><br><sub>Audio puzzle with a story · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/tiem-bang-cu/docs/GDD_TiemBangCu.pdf">GDD (Vietnamese)</a></sub></p>
+      <sub>Put cut-up cassette tapes back together. The words fit in any order; only the clock, rain and trains behind them reveal the true one. 12 tapes, one shared story, with sound captions for players who cannot hear.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://tuannor.github.io/con-cho-khong/"><img src="assets/play/cover-con-cho-khong.jpg" alt="Còn Chỗ Không? (Any Seats Left?): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/con-cho-khong/"><img src="assets/play/icon-con-cho-khong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/con-cho-khong/">Còn Chỗ Không?</a></b> · <i>Any Seats Left?</i><br><sub>Seating strategy × roguelike · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/con-cho-khong/docs/GDD_ConChoKhong.pdf">GDD (Vietnamese)</a></sub></p>
+      <sub>Run a packed holiday bus where fares depend on who sits next to whom. One passenger getting off can make a whole row pay again. 21 passenger types, 14 bus upgrades, 3 buses, a new run every time.</sub>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" align="center">
       <b>PC</b><br><sub>Needs a keyboard and mouse</sub>
     </td>
@@ -204,7 +235,7 @@
   </tr>
   <tr>
     <td valign="middle" align="center" colspan="2">
-      <b><a href="https://tuannor.github.io/#choi-ngay">See all eleven games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (PC; set traps for a streamer) and Người Lạ Bí Ẩn (PC + Mobile; a stranger for hire at funerals).</sub>
+      <b><a href="https://tuannor.github.io/#choi-ngay">See all twenty games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (PC; set traps for a streamer) and Người Lạ Bí Ẩn (PC + Mobile; a stranger for hire at funerals).</sub>
     </td>
   </tr>
 </table>
@@ -244,6 +275,11 @@ The design documents are written in Vietnamese.
 | **Khoá Kéo** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | One gesture, two stories per zipper: the punchline is the clue to the second way; how a zipper gets its weight |
 | **Thu Chồng** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | The player's own recordings become allies; boss attacks tied to the beat; difficulty checked with simulated players |
 | **Cả Phố Chịu** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.pdf) | Two laws colliding make a third event; splitting the street takes 128 set-ups to 972 with no new gadget; every day checked by a solver |
+| **Chạy Mưa** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/chay-mua/docs/GDD_ChayMua.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/chay-mua/docs/GDD_ChayMua.pdf) | Weight, outfits and sunlight pull the player three ways; planned hanging scores about twice random play in simulation |
+| **Giành Chăn** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/gianh-chan/docs/GDD_GianhChan.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/gianh-chan/docs/GDD_GianhChan.pdf) | Tug of war where speed loses: force always carries risk, and letting go is an attack |
+| **Cười Lên Nào!** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/cuoi-len-nao/docs/GDD_CuoiLenNao.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/cuoi-len-nao/docs/GDD_CuoiLenNao.pdf) | Conflicting requests; points for order and points for chaos cannot both be earned |
+| **Tiệm Băng Cũ** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/tiem-bang-cu/docs/GDD_TiemBangCu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/tiem-bang-cu/docs/GDD_TiemBangCu.pdf) | Words fit any order, background sound only one; captions make it playable without hearing |
+| **Còn Chỗ Không?** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/con-cho-khong/docs/GDD_ConChoKhong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/con-cho-khong/docs/GDD_ConChoKhong.pdf) | One-sentence rules per passenger; chain reactions come from getting off; balanced with 400 simulated runs per strategy |
 | **Kẻ Mang Án** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | First weapon applies an element, second one detonates it; bosses you skip come back in the final room; difficulty checked with simulated players |
 
 <p align="center"><img src="assets/div-tools-en.svg" alt="Tools" width="100%"></p>

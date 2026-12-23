@@ -129,7 +129,7 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play.svg" alt="Chơi ngay trên web" width="100%"></p>
 
-<p align="center">Chín bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
+<p align="center">Mười bốn bản thử chạy ngay trong trình duyệt, không cần cài. <b>Bấm vào ảnh để chơi.</b></p>
 
 <table align="center">
   <tr>
@@ -191,6 +191,37 @@
     </td>
   </tr>
   <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/chay-mua/"><img src="assets/play/cover-chay-mua.jpg" alt="Chạy Mưa: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/chay-mua/"><img src="assets/play/icon-chay-mua.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/chay-mua/">Chạy Mưa</a></b><br><sub>Arcade một ngón tay · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/chay-mua/docs/GDD_ChayMua.pdf">Đọc GDD</a></sub></p>
+      <sub>Phơi đồ trên sân thượng rồi vuốt một phát giật hết vào trước khi mưa. Đồ nặng làm dây võng, đồ hợp nhau treo cạnh nhau thì có thưởng, vệt nắng thì cứ trôi. 20 ngày và chế độ vô tận.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/gianh-chan/"><img src="assets/play/cover-gianh-chan.jpg" alt="Giành Chăn: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/gianh-chan/"><img src="assets/play/icon-gianh-chan.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/gianh-chan/">Giành Chăn</a></b><br><sub>Đối kháng hai người chung một máy · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/gianh-chan/docs/GDD_GianhChan.pdf">Đọc GDD</a></sub></p>
+      <sub>Hai người, một cái chăn. Kéo chậm thì êm, giật mạnh thì ồn, ồn quá là bị bắt quả tang. Canh xe tải chạy qua mà giật, hoặc buông tay đúng lúc cho người kia giật hụt. Có 10 đối thủ khi chơi một mình.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/cuoi-len-nao/"><img src="assets/play/cover-cuoi-len-nao.jpg" alt="Cười Lên Nào!: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/cuoi-len-nao/"><img src="assets/play/icon-cuoi-len-nao.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/cuoi-len-nao/">Cười Lên Nào!</a></b><br><sub>Giải đố hài dùng vật lý · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/cuoi-len-nao/docs/GDD_CuoiLenNao.pdf">Đọc GDD</a></sub></p>
+      <sub>Bạn là thợ ảnh, phải kéo và quăng cả họ vào khung hình. Ai cũng có yêu cầu riêng, và hay trái ngược nhau. Bấm máy đúng một lần. 24 tấm ảnh, có album và chế độ vô tận.</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/tiem-bang-cu/"><img src="assets/play/cover-tiem-bang-cu.jpg" alt="Tiệm Băng Cũ: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/tiem-bang-cu/"><img src="assets/play/icon-tiem-bang-cu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/tiem-bang-cu/">Tiệm Băng Cũ</a></b><br><sub>Giải đố bằng tai, kể chuyện · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/tiem-bang-cu/docs/GDD_TiemBangCu.pdf">Đọc GDD</a></sub></p>
+      <sub>Nối lại những cuốn băng cassette bị cắt rời. Lời nói sắp kiểu nào cũng được, chỉ có tiếng chuông, tiếng mưa, tiếng tàu phía sau mới cho biết thứ tự thật. 12 cuốn băng, một câu chuyện chung. Có chữ tả âm thanh cho người không nghe được.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <a href="https://tuannor.github.io/con-cho-khong/"><img src="assets/play/cover-con-cho-khong.jpg" alt="Còn Chỗ Không?: bấm để chơi trên web" width="100%"></a>
+      <p><a href="https://tuannor.github.io/con-cho-khong/"><img src="assets/play/icon-con-cho-khong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/con-cho-khong/">Còn Chỗ Không?</a></b><br><sub>Chiến thuật xếp chỗ × roguelike · <b>Mobile</b> · <a href="https://github.com/TuanNor/TuanNor.github.io/blob/main/con-cho-khong/docs/GDD_ConChoKhong.pdf">Đọc GDD</a></sub></p>
+      <sub>Làm lơ xe Tết: ai ngồi cạnh ai quyết định tiền vé. Một người xuống xe có thể làm cả dãy ghế trả tiền thêm. 21 loại khách, 14 món trang trí, 3 loại xe, mỗi chuyến một khác.</sub>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" align="center">
       <b>PC</b><br><sub>Cần bàn phím và chuột</sub>
     </td>
@@ -204,7 +235,7 @@
   </tr>
   <tr>
     <td valign="middle" align="center" colspan="2">
-      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ mười một game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (PC, đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (PC + Mobile, dịch vụ thuê người lạ tới đám tang).</sub>
+      <b><a href="https://tuannor.github.io/#choi-ngay">Xem đủ hai mươi game trên portfolio</a></b><br><sub>Có thêm Cái Bẫy Của Tôi (PC, đặt bẫy cho một streamer) và Người Lạ Bí Ẩn (PC + Mobile, dịch vụ thuê người lạ tới đám tang).</sub>
     </td>
   </tr>
 </table>
@@ -242,6 +273,11 @@
 | **Khoá Kéo** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | Một động tác, hai chuyện trong mỗi khoá: câu đùa là manh mối cho cách kéo thứ hai; cách làm cho cái khoá có sức nặng |
 | **Thu Chồng** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | Bản thu của người chơi thành đồng đội; đòn boss gắn vào phách nhạc; độ khó đối chiếu bằng người chơi giả lập |
 | **Cả Phố Chịu** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.pdf) | Hai luật va nhau đẻ ra chuyện thứ ba; chia đôi con phố nâng 128 cách đặt lên 972 mà không thêm món nào; mọi ngày đều qua máy giải |
+| **Chạy Mưa** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/chay-mua/docs/GDD_ChayMua.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/chay-mua/docs/GDD_ChayMua.pdf) | Sức nặng, bộ đồ và vệt nắng kéo người chơi về ba hướng khác nhau; treo có tính toán được gấp đôi treo bừa trong mô phỏng |
+| **Giành Chăn** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/gianh-chan/docs/GDD_GianhChan.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/gianh-chan/docs/GDD_GianhChan.pdf) | Kéo co mà kéo nhanh là thua: sức mạnh luôn đi kèm rủi ro, buông tay cũng là một đòn |
+| **Cười Lên Nào!** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/cuoi-len-nao/docs/GDD_CuoiLenNao.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/cuoi-len-nao/docs/GDD_CuoiLenNao.pdf) | Yêu cầu trái ngược nhau; điểm cho sự ngay ngắn và điểm cho sự hỗn loạn không thể cùng đạt |
+| **Tiệm Băng Cũ** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/tiem-bang-cu/docs/GDD_TiemBangCu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/tiem-bang-cu/docs/GDD_TiemBangCu.pdf) | Lời nói xếp kiểu nào cũng được, chỉ tiếng nền có một thứ tự đúng; có chữ tả âm thanh thay cho nghe |
+| **Còn Chỗ Không?** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/con-cho-khong/docs/GDD_ConChoKhong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/con-cho-khong/docs/GDD_ConChoKhong.pdf) | Mỗi khách một luật trong một câu; lúc khách xuống xe mới là chỗ sinh phản ứng dây chuyền; cân bằng bằng 400 chuyến mô phỏng mỗi cách chơi |
 | **Kẻ Mang Án** | — | [Đọc](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | Vũ khí đầu gây hệ, vũ khí sau kích nổ; bỏ qua cận thần thì phòng trùm đông hơn; độ khó đối chiếu bằng người chơi giả lập |
 
 <p align="center"><img src="assets/div-tools.svg" alt="Công cụ" width="100%"></p>
