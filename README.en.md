@@ -129,7 +129,7 @@
 <!-- ───────────── CHƠI NGAY TRÊN WEB ───────────── -->
 <p align="center"><img src="assets/div-play-en.svg" alt="Play in your browser" width="100%"></p>
 
-<p align="center">Eight prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
+<p align="center">Nine prototypes that run right in the browser, no install. <b>Click a picture to play.</b></p>
 
 <table align="center">
   <tr>
@@ -170,7 +170,7 @@
       <sub>You interpret at an engagement visit between Auntie Sáu and the King of the Sea. Translate honestly and they flip the table; lie and you must remember every lie, because they will ask again. 5 ceremonies, from proposal to maternity ward.</sub>
     </td>
     <td valign="top" width="50%">
-      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg" alt="Khoá Kéo (Zipper): click to play in the browser" width="100%"></a>
+      <a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/cover-khoa-keo.jpg?v=2" alt="Khoá Kéo (Zipper): click to play in the browser" width="100%"></a>
       <p><a href="https://tuannor.github.io/khoa-keo/"><img src="assets/play/icon-khoa-keo.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/khoa-keo/">Khoá Kéo <sub>(Zipper)</sub></a></b><br><sub>Tactile toy · Mouse, touch</sub></p>
       <sub>24 zippers, each with its own feel in the hand: one jams, one slips, one fights back, one plays music, one winds time. Open it to see what is inside. No score, no timer.</sub>
     </td>
@@ -181,8 +181,15 @@
       <p><a href="https://tuannor.github.io/thu-chong/"><img src="assets/play/icon-thu-chong.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/thu-chong/">Thu Chồng <sub>(Overdub)</sub></a></b><br><sub>Rhythm action boss fight · Touch, keyboard</sub></p>
       <sub>Every 8 seconds your own recording stays and fights the boss beside you, stacking up into a full band. Where you stand now is your formation for the next loop; hits on the same beat become harmony.</sub>
     </td>
-    <td valign="middle" align="center" width="50%">
-      <b><a href="https://tuannor.github.io/#choi-ngay">See all ten games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (set traps for a streamer) and Người Lạ Bí Ẩn (a stranger for hire at funerals).</sub>
+    <td valign="top" width="50%">
+      <a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/cover-ca-pho-chiu.jpg" alt="Cả Phố Chịu (The Whole Street): click to play in the browser" width="100%"></a>
+      <p><a href="https://tuannor.github.io/ca-pho-chiu/"><img src="assets/play/icon-ca-pho-chiu.png" alt="" width="44" align="left"></a><b><a href="https://tuannor.github.io/ca-pho-chiu/">Cả Phố Chịu <sub>(The Whole Street)</sub></a></b><br><sub>Logic puzzle comedy · Mouse, keys, touch</sub></p>
+      <sub>You run a shop that lends out impossible gadgets. Each one bends a law of physics, and the whole street has to live with it. Find the mix everyone can stand. 24 days, 7 gadgets, 8 accidents when two laws collide.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle" align="center" colspan="2">
+      <b><a href="https://tuannor.github.io/#choi-ngay">See all eleven games on my portfolio</a></b><br><sub>Also there: Cái Bẫy Của Tôi (set traps for a streamer) and Người Lạ Bí Ẩn (a stranger for hire at funerals).</sub>
     </td>
   </tr>
 </table>
@@ -221,6 +228,7 @@ The design documents are written in Vietnamese.
 | **Phiên Dịch Bậy** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/phien-dich-bay/docs/GDD_PhienDichBay.pdf) | Every lie is a debt of memory; one action, five translation rules; difficulty measured by how much a player remembers |
 | **Khoá Kéo** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/khoa-keo/docs/GDD_KhoaKeo.pdf) | One gesture, 24 feelings in the hand; how a zipper gets its weight |
 | **Thu Chồng** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/thu-chong/docs/GDD_ThuChong.pdf) | The player's own recordings become allies; boss attacks tied to the beat; difficulty checked with simulated players |
+| **Cả Phố Chịu** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ca-pho-chiu/docs/GDD_CaPhoChiu.pdf) | Two laws colliding make a third event; splitting the street takes 128 set-ups to 972 with no new gadget; every day checked by a solver |
 | **Kẻ Mang Án** | — | [Read](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.md) · [PDF](https://github.com/TuanNor/TuanNor.github.io/blob/main/ke-mang-an/docs/GDD_Ke_Mang_An.pdf) | First weapon applies an element, second one detonates it; bosses you skip come back in the final room; difficulty checked with simulated players |
 
 <p align="center"><img src="assets/div-tools-en.svg" alt="Tools" width="100%"></p>
